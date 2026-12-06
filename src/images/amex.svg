@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="52" viewBox="0 0 84 52">
+  <rect x="1" y="1" width="82" height="50" rx="5" fill="#e9f5fc" stroke="#a8d1e8"/>
+  <rect x="10" y="11" width="12" height="9" rx="2" fill="#c9a85d"/>
+  <text x="42" y="33" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#145276">AMERICAN</text>
+  <text x="42" y="44" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#145276">EXPRESS</text>
+</svg>

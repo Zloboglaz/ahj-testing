@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Учебный виджет проверки номера карты по алгоритму Луна"
+    />
+    <title>Credit Card Validator</title>
+  </head>
+  <body>
+    <main class="validator">
+      <h1>Credit Card Validator</h1>
+      <p class="description">
+        Введите номер карты и узнайте платёжную систему.
+      </p>
+      <div
+        class="payment-systems"
+        aria-label="Поддерживаемые платёжные системы"
+      >
+        <img
+          class="payment-card"
+          data-system="visa"
+          alt="Visa"
+          width="84"
+          height="52"
+        />
+        <img
+          class="payment-card"
+          data-system="mastercard"
+          alt="Mastercard"
+          width="84"
+          height="52"
+        />
+        <img
+          class="payment-card"
+          data-system="amex"
+          alt="American Express"
+          width="84"
+          height="52"
+        />
+        <img
+          class="payment-card"
+          data-system="mir"
+          alt="Мир"
+          width="84"
+          height="52"
+        />
+      </div>
+      <form class="validator-form" novalidate>
+        <label for="card-number">Номер карты</label>
+        <div class="form-controls">
+          <input
+            id="card-number"
+            name="card-number"
+            type="text"
+            inputmode="numeric"
+            autocomplete="off"
+            placeholder="4111 1111 1111 1111"
+            aria-describedby="card-result"
+            spellcheck="false"
+          />
+          <button type="submit">Проверить</button>
+        </div>
+      </form>
+      <p
+        id="card-result"
+        class="result"
+        role="status"
+        aria-live="polite"
+        aria-atomic="true"
+      ></p>
+    </main>
+  </body>
+</html>
