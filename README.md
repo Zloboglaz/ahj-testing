@@ -1,6 +1,6 @@
 # Credit Card Validator
 
-[![Build status](https://github.com/Zloboglaz/ahj-testing/actions/workflows/deploy.yml/badge.svg)](https://github.com/Zloboglaz/ahj-testing/actions/workflows/deploy.yml)
+[![Build status](https://github.com/Zloboglaz/ahj-testing/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/Zloboglaz/ahj-testing/actions/workflows/deploy.yml)
 
 Домашнее задание по теме «Организация тестирования» на курсе Нетологии.
 
